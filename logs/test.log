@@ -1,0 +1,17 @@
+18:20:35.921 [main] INFO  com.api.listeners.TestListener - Starting Test Suite: BankingApiAutomation
+18:20:35.954 [main] INFO  com.api.listeners.TestListener - Starting Test: loginTest
+18:20:37.343 [main] INFO  com.api.listeners.TestListener - Test Passed: loginTest
+18:20:37.345 [main] INFO  com.api.listeners.TestListener - Finished Test Suite: BankingApiAutomation
+19:00:23.492 [main] INFO  com.api.listeners.TestListener - Starting Test Suite: BankingApiAutomation
+19:00:23.516 [main] INFO  com.api.listeners.TestListener - Starting Test: loginTest
+19:00:23.522 [main] ERROR com.api.listeners.TestListener - Test Failed: loginTest
+19:00:23.526 [main] INFO  com.api.listeners.TestListener - Finished Test Suite: BankingApiAutomation
+19:03:21.955 [main] INFO  com.api.listeners.TestListener - Starting Test Suite: BankingApiAutomation
+19:03:21.988 [main] INFO  com.api.listeners.TestListener - Starting Test: loginTest
+19:03:22.767 [main] INFO  com.api.filters.LoggingFilter - Request: POST http://64.227.160.186:8080/api/auth/login
+19:03:22.767 [main] INFO  com.api.filters.LoggingFilter - Headers: Accept=*/*
+Content-Type=application/json
+19:03:23.097 [main] INFO  com.api.filters.LoggingFilter - Response Status: 200
+19:03:23.103 [main] INFO  com.api.filters.LoggingFilter - Response Body: {"token":"eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJyYWppYiIsImlhdCI6MTc2MzEyNzIwMywiZXhwIjoxNzYzMTMwODAzfQ.UnGE30V_2A7yIKJSkPF8T-Sgq2vrmagKigTm5yZtNNw","type":"Bearer","id":3019,"username":"rajib","email":"brajib245@gmail.com","roles":["ROLE_USER"]}
+19:03:23.151 [main] INFO  com.api.listeners.TestListener - Test Passed: loginTest
+19:03:23.152 [main] INFO  com.api.listeners.TestListener - Finished Test Suite: BankingApiAutomation
